@@ -12,6 +12,9 @@ A local dashboard shows every stage. The pipeline never submits anything: you re
 yourself. If you connect Gmail, replies from companies (confirmations, interview invites, rejections) update each job's
 status, which closes the loop.
 
+Why it's built this way, and what I learned building it: [job-scout: an AI pipeline that reads job posts and never
+applies for me](https://iamsushant.dev/writing/building-job-scout/).
+
 ## How it works
 
 ```
@@ -231,3 +234,5 @@ Each one turns on when its setting is in `.env` (with Docker, run `docker compos
 ## License
 
 MIT, see [LICENSE](LICENSE). Bundled fonts and icons keep their own licenses: see [NOTICE](NOTICE).
+
+Built by [Sushant Nandwani](https://iamsushant.dev/).
